@@ -17,7 +17,7 @@
 			};
 
 			$.post(ajaxurl, data, function (response) {
-				response = $.trim(response);
+				response = ( response || '' ).trim();
 
 				if ('1' == response) {
 					main_control.parent().parent().addClass('active');

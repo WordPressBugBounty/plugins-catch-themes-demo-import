@@ -4,8 +4,8 @@ Donate link: https://catchplugins.com/plugins/catch-themes-demo-import/
 Tags: import, content, demo, settings, theme options
 Requires at least: 5.9
 Requires PHP: 7.4
-Tested up to: 7.0
-Stable tag: 3.4
+Tested up to: 7.2
+Stable tag: 3.4.1
 License: GPLv3 or later
 License URI: http://www.gnu.org/licenses/gpl-3.0.txt
 
@@ -297,6 +297,10 @@ add_filter( 'cp-ctdi/confirmation_dialog_options', 'my_theme_ctdi_confirmation_d
 `
 
 == Changelog ==
+
+= 3.4.1 (Released: December 30, 2026) =
+* Compatibility check up to WordPress 7.2.
+* Updated deprecated jQuery code for jQuery 4 compatibility.
 
 = 3.4 (Released: July 11, 2026) =
 * Security: The helper that installs/activates the Essential Content Types plugin now checks user permissions and a security token before doing anything, and only accepts the two Essential Content Types plugins (Reported by PRISM via Wordfence)
